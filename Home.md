@@ -5,4 +5,4 @@ Another thing to include could be e.g. a limitation on the period that a person 
 
 Invite anybody who is interested to join in, and try to improve the software and add options or ideas to investigate.
 
-Rini Verschelling, 30-10-2021
+Rini Verschelling, 30-10-2021 
